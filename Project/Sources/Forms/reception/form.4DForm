@@ -1,0 +1,274 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 1280,
+	"windowMinHeight": 760,
+	"windowMaxWidth": 1280,
+	"windowMaxHeight": 760,
+	"width": 1280,
+	"height": 760,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "予約受付画面",
+	"destination": "detailScreen",
+	"colorScheme": "light",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"rectHeader": {
+					"type": "rectangle",
+					"top": 0,
+					"left": 0,
+					"width": 1280,
+					"height": 88,
+					"fill": "#3B6FB6",
+					"stroke": "#3B6FB6"
+				},
+				"txtTitle": {
+					"type": "text",
+					"top": 20,
+					"left": 32,
+					"width": 400,
+					"height": 48,
+					"text": "予約受付",
+					"fontSize": 28,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"txtHeaderCompany": {
+					"type": "input",
+					"dataSource": "Form.companyName",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"top": 28,
+					"left": 640,
+					"width": 600,
+					"height": 36,
+					"fontSize": 22,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF",
+					"textAlign": "right",
+					"verticalAlign": "middle",
+					"multiline": "no",
+					"fill": "#3B6FB6"
+				},
+				"rectCurrentPanel": {
+					"type": "rectangle",
+					"top": 128,
+					"left": 680,
+					"width": 560,
+					"height": 260,
+					"fill": "#F2F5FA",
+					"stroke": "#C9D4E5",
+					"borderRadius": 12
+				},
+				"lblCurrent": {
+					"type": "text",
+					"top": 150,
+					"left": 700,
+					"width": 520,
+					"height": 28,
+					"text": "ただいまご案内中の番号",
+					"fontSize": 18,
+					"stroke": "#55617A",
+					"textAlign": "center"
+				},
+				"txtCurrent": {
+					"type": "input",
+					"dataSource": "Form.currentNumber",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"top": 188,
+					"left": 700,
+					"width": 520,
+					"height": 180,
+					"fontSize": 120,
+					"fontWeight": "bold",
+					"stroke": "#22355C",
+					"textAlign": "center",
+					"verticalAlign": "middle",
+					"multiline": "no",
+					"fill": "#F2F5FA"
+				},
+				"lblDoneList": {
+					"type": "text",
+					"top": 128,
+					"left": 48,
+					"width": 320,
+					"height": 28,
+					"text": "ご案内済の番号",
+					"fontSize": 18,
+					"stroke": "#55617A"
+				},
+				"lbNumbers": {
+					"type": "listbox",
+					"top": 168,
+					"left": 48,
+					"width": 592,
+					"height": 220,
+					"resizingMode": "legacy",
+					"listboxType": "collection",
+					"rowHeight": "36px",
+					"dataSource": "Form.rows",
+					"columns": [
+						{
+							"name": "colNumber",
+							"dataSource": "This.number",
+							"textAlign": "center",
+							"verticalAlign": "middle",
+							"width": 280,
+							"minWidth": 200,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrNumber",
+								"text": "受付番号"
+							},
+							"footer": {
+								"name": "ftrNumber",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colStatus",
+							"dataSource": "This.status",
+							"textAlign": "center",
+							"verticalAlign": "middle",
+							"width": 280,
+							"minWidth": 200,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrStatus",
+								"text": "状態"
+							},
+							"footer": {
+								"name": "ftrStatus",
+								"truncateMode": "none"
+							}
+						}
+					]
+				},
+				"lblWaiting": {
+					"type": "text",
+					"top": 448,
+					"left": 48,
+					"width": 280,
+					"height": 28,
+					"text": "お待ち組数",
+					"fontSize": 18,
+					"stroke": "#55617A"
+				},
+				"txtWaiting": {
+					"type": "input",
+					"dataSource": "Form.waitingCount",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"top": 484,
+					"left": 48,
+					"width": 280,
+					"height": 64,
+					"fontSize": 44,
+					"fontWeight": "bold",
+					"stroke": "#22355C",
+					"verticalAlign": "middle",
+					"multiline": "no",
+					"fill": "#FFFFFF"
+				},
+				"lblWaitTime": {
+					"type": "text",
+					"top": 448,
+					"left": 368,
+					"width": 280,
+					"height": 28,
+					"text": "予想お待ち時間",
+					"fontSize": 18,
+					"stroke": "#55617A"
+				},
+				"txtWaitTime": {
+					"type": "input",
+					"dataSource": "Form.waitTime",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"top": 484,
+					"left": 368,
+					"width": 280,
+					"height": 64,
+					"fontSize": 44,
+					"fontWeight": "bold",
+					"stroke": "#22355C",
+					"verticalAlign": "middle",
+					"multiline": "no",
+					"fill": "#FFFFFF"
+				},
+				"btnNewTicket": {
+					"type": "button",
+					"style": "flat",
+					"top": 600,
+					"left": 48,
+					"width": 600,
+					"height": 120,
+					"text": "受付は こちらから",
+					"fontSize": 32,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF",
+					"fill": "#2E7D32",
+					"method": "ObjectMethods/btnNewTicket.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"txtCompanyInfo": {
+					"type": "input",
+					"dataSource": "Form.companyInfo",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"top": 580,
+					"left": 680,
+					"width": 400,
+					"height": 140,
+					"fontSize": 12,
+					"stroke": "#55617A",
+					"verticalAlign": "top",
+					"multiline": "yes",
+					"fill": "#FFFFFF"
+				},
+				"btnLogo": {
+					"type": "button",
+					"style": "custom",
+					"customBackgroundPicture": "/RESOURCES/Images/companyLogo.png",
+					"top": 600,
+					"left": 1104,
+					"width": 136,
+					"height": 120,
+					"method": "ObjectMethods/btnLogo.4dm",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	],
+	"menuBar": "Menu Bar #1"
+}

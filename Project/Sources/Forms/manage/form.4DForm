@@ -1,0 +1,144 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 560,
+	"windowMinHeight": 480,
+	"windowMaxWidth": 560,
+	"windowMaxHeight": 480,
+	"width": 560,
+	"height": 480,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "受付管理",
+	"destination": "detailScreen",
+	"colorScheme": "light",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"rectHeader": {
+					"type": "rectangle",
+					"top": 0,
+					"left": 0,
+					"width": 560,
+					"height": 64,
+					"fill": "#3B6FB6",
+					"stroke": "#3B6FB6"
+				},
+				"txtTitle": {
+					"type": "text",
+					"top": 14,
+					"left": 24,
+					"width": 400,
+					"height": 36,
+					"text": "受付管理",
+					"fontSize": 22,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"lbQueue": {
+					"type": "listbox",
+					"top": 88,
+					"left": 24,
+					"width": 512,
+					"height": 240,
+					"resizingMode": "legacy",
+					"listboxType": "collection",
+					"rowHeight": "36px",
+					"selectionMode": "single",
+					"dataSource": "Form.rows",
+					"currentItemSource": "Form.selected",
+					"columns": [
+						{
+							"name": "colNumber",
+							"dataSource": "This.number",
+							"textAlign": "center",
+							"verticalAlign": "middle",
+							"width": 236,
+							"minWidth": 160,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrNumber",
+								"text": "受付番号"
+							},
+							"footer": {
+								"name": "ftrNumber",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colStatus",
+							"dataSource": "This.status",
+							"textAlign": "center",
+							"verticalAlign": "middle",
+							"width": 236,
+							"minWidth": 160,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrStatus",
+								"text": "状態"
+							},
+							"footer": {
+								"name": "ftrStatus",
+								"truncateMode": "none"
+							}
+						}
+					]
+				},
+				"btnDone": {
+					"type": "button",
+					"style": "flat",
+					"top": 360,
+					"left": 24,
+					"width": 160,
+					"height": 44,
+					"text": "受付済み",
+					"fontSize": 16,
+					"method": "ObjectMethods/btnDone.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnReset": {
+					"type": "button",
+					"style": "flat",
+					"top": 360,
+					"left": 200,
+					"width": 160,
+					"height": 44,
+					"text": "リセット",
+					"fontSize": 16,
+					"stroke": "#B3261E",
+					"method": "ObjectMethods/btnReset.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnClose": {
+					"type": "button",
+					"style": "flat",
+					"top": 360,
+					"left": 376,
+					"width": 160,
+					"height": 44,
+					"text": "閉じる",
+					"fontSize": 16,
+					"action": "cancel"
+				}
+			}
+		}
+	],
+	"menuBar": "Menu Bar #1"
+}

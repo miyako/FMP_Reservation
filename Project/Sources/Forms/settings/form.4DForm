@@ -1,0 +1,246 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 640,
+	"windowMinHeight": 660,
+	"windowMaxWidth": 640,
+	"windowMaxHeight": 660,
+	"width": 640,
+	"height": 660,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "受付設定",
+	"destination": "detailScreen",
+	"colorScheme": "light",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"rectHeader": {
+					"type": "rectangle",
+					"top": 0,
+					"left": 0,
+					"width": 640,
+					"height": 64,
+					"fill": "#3B6FB6",
+					"stroke": "#3B6FB6"
+				},
+				"txtTitle": {
+					"type": "text",
+					"top": 14,
+					"left": 24,
+					"width": 400,
+					"height": 36,
+					"text": "受付設定",
+					"fontSize": 22,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"lblSystemTitle": {
+					"type": "text",
+					"top": 92,
+					"left": 32,
+					"width": 160,
+					"height": 24,
+					"text": "システムタイトル",
+					"fontSize": 13,
+					"stroke": "#55617A"
+				},
+				"inpSystemTitle": {
+					"type": "input",
+					"dataSource": "Form.s.systemTitle",
+					"dataSourceTypeHint": "text",
+					"top": 92,
+					"left": 200,
+					"width": 408,
+					"height": 24,
+					"multiline": "no"
+				},
+				"lblCompanyName": {
+					"type": "text",
+					"top": 132,
+					"left": 32,
+					"width": 160,
+					"height": 24,
+					"text": "会社名",
+					"fontSize": 13,
+					"stroke": "#55617A"
+				},
+				"inpCompanyName": {
+					"type": "input",
+					"dataSource": "Form.s.companyName",
+					"dataSourceTypeHint": "text",
+					"top": 132,
+					"left": 200,
+					"width": 408,
+					"height": 24,
+					"multiline": "no"
+				},
+				"lblPostal": {
+					"type": "text",
+					"top": 172,
+					"left": 32,
+					"width": 160,
+					"height": 24,
+					"text": "会社郵便番号",
+					"fontSize": 13,
+					"stroke": "#55617A"
+				},
+				"inpPostal": {
+					"type": "input",
+					"dataSource": "Form.s.companyPostalCode",
+					"dataSourceTypeHint": "text",
+					"top": 172,
+					"left": 200,
+					"width": 160,
+					"height": 24,
+					"multiline": "no"
+				},
+				"lblTel": {
+					"type": "text",
+					"top": 212,
+					"left": 32,
+					"width": 160,
+					"height": 24,
+					"text": "会社Tel",
+					"fontSize": 13,
+					"stroke": "#55617A"
+				},
+				"inpTel": {
+					"type": "input",
+					"dataSource": "Form.s.companyTel",
+					"dataSourceTypeHint": "text",
+					"top": 212,
+					"left": 200,
+					"width": 240,
+					"height": 24,
+					"multiline": "no"
+				},
+				"lblEmail": {
+					"type": "text",
+					"top": 252,
+					"left": 32,
+					"width": 160,
+					"height": 24,
+					"text": "会社Email",
+					"fontSize": 13,
+					"stroke": "#55617A"
+				},
+				"inpEmail": {
+					"type": "input",
+					"dataSource": "Form.s.companyEmail",
+					"dataSourceTypeHint": "text",
+					"top": 252,
+					"left": 200,
+					"width": 408,
+					"height": 24,
+					"multiline": "no"
+				},
+				"lblAddress": {
+					"type": "text",
+					"top": 292,
+					"left": 32,
+					"width": 160,
+					"height": 24,
+					"text": "会社住所",
+					"fontSize": 13,
+					"stroke": "#55617A"
+				},
+				"inpAddress": {
+					"type": "input",
+					"dataSource": "Form.s.companyAddress",
+					"dataSourceTypeHint": "text",
+					"top": 292,
+					"left": 200,
+					"width": 408,
+					"height": 48,
+					"multiline": "yes"
+				},
+				"lblWait": {
+					"type": "text",
+					"top": 356,
+					"left": 32,
+					"width": 160,
+					"height": 24,
+					"text": "お一人の処理時間（分）",
+					"fontSize": 13,
+					"stroke": "#55617A"
+				},
+				"inpWait": {
+					"type": "input",
+					"dataSource": "Form.s.waitMinutes",
+					"dataSourceTypeHint": "number",
+					"top": 356,
+					"left": 200,
+					"width": 120,
+					"height": 24,
+					"multiline": "no"
+				},
+				"chkPrint": {
+					"type": "checkbox",
+					"top": 396,
+					"left": 200,
+					"width": 300,
+					"height": 24,
+					"text": "受付時に受付票を印刷する",
+					"fontSize": 13,
+					"dataSource": "Form.s.printTicket"
+				},
+				"lblComment": {
+					"type": "text",
+					"top": 436,
+					"left": 32,
+					"width": 160,
+					"height": 24,
+					"text": "掲示コメント",
+					"fontSize": 13,
+					"stroke": "#55617A"
+				},
+				"inpComment": {
+					"type": "input",
+					"dataSource": "Form.s.comment",
+					"dataSourceTypeHint": "text",
+					"top": 436,
+					"left": 200,
+					"width": 408,
+					"height": 120,
+					"multiline": "yes"
+				},
+				"btnCancel": {
+					"type": "button",
+					"style": "flat",
+					"top": 588,
+					"left": 320,
+					"width": 136,
+					"height": 36,
+					"text": "キャンセル",
+					"fontSize": 14,
+					"action": "cancel"
+				},
+				"btnSave": {
+					"type": "button",
+					"style": "flat",
+					"defaultButton": true,
+					"top": 588,
+					"left": 472,
+					"width": 136,
+					"height": 36,
+					"text": "保存",
+					"fontSize": 14,
+					"action": "accept"
+				}
+			}
+		}
+	],
+	"menuBar": "Menu Bar #1"
+}

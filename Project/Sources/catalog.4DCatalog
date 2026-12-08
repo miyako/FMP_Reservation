@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="FMP_Reservation" uuid="B0000000000000000000000000000001" collation_locale="ja-jp">
+  <schema name="DEFAULT_SCHEMA"/>
+
+  <table name="Receptions" uuid="A0010000000000000000000000000000" id="1">
+    <field name="ID" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+    <field name="number" uuid="F0010002000000000000000000000000" type="10" limiting_length="8" id="2"/>
+    <field name="active" uuid="F0010003000000000000000000000000" type="1" id="3"/>
+    <field name="fmKey" uuid="F0010004000000000000000000000000" type="10" limiting_length="255" id="4"/>
+    <field name="createdAt" uuid="F0010005000000000000000000000000" type="10" limiting_length="32" id="5"/>
+    <field name="createdBy" uuid="F0010006000000000000000000000000" type="10" limiting_length="64" id="6"/>
+    <field name="modifiedAt" uuid="F0010007000000000000000000000000" type="10" limiting_length="32" id="7"/>
+    <field name="modifiedBy" uuid="F0010008000000000000000000000000" type="10" limiting_length="64" id="8"/>
+    <primary_key field_name="ID" field_uuid="F0010001000000000000000000000000"/>
+  </table>
+
+  <table name="AppSettings" uuid="A0020000000000000000000000000000" id="2">
+    <field name="ID" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+    <field name="systemTitle" uuid="F0020002000000000000000000000000" type="10" limiting_length="64" id="2"/>
+    <field name="companyName" uuid="F0020003000000000000000000000000" type="10" limiting_length="64" id="3"/>
+    <field name="companyPostalCode" uuid="F0020004000000000000000000000000" type="10" limiting_length="16" id="4"/>
+    <field name="companyAddress" uuid="F0020005000000000000000000000000" type="14" id="5"/>
+    <field name="companyEmail" uuid="F0020006000000000000000000000000" type="10" limiting_length="128" id="6"/>
+    <field name="companyTel" uuid="F0020007000000000000000000000000" type="10" limiting_length="32" id="7"/>
+    <field name="waitMinutes" uuid="F0020008000000000000000000000000" type="3" id="8"/>
+    <field name="comment" uuid="F0020009000000000000000000000000" type="14" id="9"/>
+    <field name="printTicket" uuid="F002000A00000000000000000000000" type="1" id="10"/>
+    <field name="systemLogoName" uuid="F002000B00000000000000000000000" type="10" limiting_length="128" id="11"/>
+    <field name="companyLogoName" uuid="F002000C00000000000000000000000" type="10" limiting_length="128" id="12"/>
+    <field name="fmKey" uuid="F002000D00000000000000000000000" type="10" limiting_length="255" id="13"/>
+    <field name="createdAt" uuid="F002000E00000000000000000000000" type="10" limiting_length="32" id="14"/>
+    <field name="createdBy" uuid="F002000F00000000000000000000000" type="10" limiting_length="64" id="15"/>
+    <field name="modifiedAt" uuid="F002001000000000000000000000000" type="10" limiting_length="32" id="16"/>
+    <field name="modifiedBy" uuid="F002001100000000000000000000000" type="10" limiting_length="64" id="17"/>
+    <primary_key field_name="ID" field_uuid="F0020001000000000000000000000000"/>
+  </table>
+
+  <index kind="regular" unique_keys="false" uuid="C0010002000000000000000000000000" type="1">
+    <field_ref uuid="F0010002000000000000000000000000" name="number">
+      <table_ref uuid="A0010000000000000000000000000000" name="Receptions"/>
+    </field_ref>
+  </index>
+
+  <base_extra>
+    <journal_file journal_file_enabled="true"/>
+  </base_extra>
+</base>

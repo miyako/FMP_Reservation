@@ -1,0 +1,148 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 800,
+	"windowMinHeight": 560,
+	"windowMaxWidth": 800,
+	"windowMaxHeight": 560,
+	"width": 800,
+	"height": 560,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "予約受付",
+	"destination": "detailScreen",
+	"colorScheme": "light",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"rectHeader": {
+					"type": "rectangle",
+					"top": 0,
+					"left": 0,
+					"width": 800,
+					"height": 96,
+					"fill": "#3B6FB6",
+					"stroke": "#3B6FB6"
+				},
+				"txtTitle": {
+					"type": "text",
+					"top": 14,
+					"left": 0,
+					"width": 800,
+					"height": 48,
+					"text": "予約受付",
+					"fontSize": 30,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF",
+					"textAlign": "center"
+				},
+				"txtSubtitle": {
+					"type": "text",
+					"top": 62,
+					"left": 0,
+					"width": 800,
+					"height": 20,
+					"text": "予約受付システム（FileMakerサンプル0097の4D移植版）",
+					"fontSize": 12,
+					"stroke": "#DCE6F5",
+					"textAlign": "center"
+				},
+				"txtIntro": {
+					"type": "text",
+					"top": 130,
+					"left": 48,
+					"width": 704,
+					"height": 190,
+					"text": "本アプリはiPadで「受付と番号発行」をおこなうものです。\n次の手順で受付を開始します。\n\n1.「受付設定」ボタンから基本的な設定をおこなう\n2.「受付開始」ボタンから毎日の受付を開始する\n\n※受付画面右下に表示されている会社ロゴ画像を押すとウインドウが表示されます。\nそこで、受付番号を「受付済み」にすることができます。\nまた、同じウインドウ上にあるリセットボタンで受付番号を初期化することができます。",
+					"fontSize": 14,
+					"stroke": "#333333",
+					"textAlign": "left",
+					"verticalAlign": "top"
+				},
+				"btnSettings": {
+					"type": "button",
+					"style": "flat",
+					"top": 348,
+					"left": 120,
+					"width": 240,
+					"height": 60,
+					"text": "受付設定",
+					"fontSize": 20,
+					"method": "ObjectMethods/btnSettings.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnStart": {
+					"type": "button",
+					"style": "flat",
+					"defaultButton": true,
+					"top": 348,
+					"left": 440,
+					"width": 240,
+					"height": 60,
+					"text": "受付開始",
+					"fontSize": 20,
+					"method": "ObjectMethods/btnStart.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnSystemSettings": {
+					"type": "button",
+					"style": "toolbar",
+					"top": 500,
+					"left": 640,
+					"width": 120,
+					"height": 28,
+					"text": "システム設定",
+					"fontSize": 12,
+					"method": "ObjectMethods/btnSettings.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnAbout": {
+					"type": "button",
+					"style": "toolbar",
+					"top": 500,
+					"left": 48,
+					"width": 80,
+					"height": 28,
+					"text": "About",
+					"fontSize": 12,
+					"method": "ObjectMethods/btnAbout.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnInfo": {
+					"type": "button",
+					"style": "toolbar",
+					"top": 500,
+					"left": 140,
+					"width": 80,
+					"height": 28,
+					"text": "Info",
+					"fontSize": 12,
+					"method": "ObjectMethods/btnAbout.4dm",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	],
+	"menuBar": "Menu Bar #1"
+}
